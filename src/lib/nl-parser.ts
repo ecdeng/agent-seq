@@ -1,7 +1,7 @@
 import { TraceData } from "./types";
 import { SYSTEM_PROMPT } from "./prompts";
 
-const GEMINI_MODEL = "gemini-3.1-flash-preview";
+const GEMINI_MODEL = "gemini-3.1-flash-lite-preview";
 const GEMINI_URL = `https://generativelanguage.googleapis.com/v1beta/models/${GEMINI_MODEL}:generateContent`;
 
 export async function parseNaturalLanguage(
